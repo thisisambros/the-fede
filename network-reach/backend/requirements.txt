@@ -1,0 +1,46 @@
+# FastAPI and server
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Database
+sqlalchemy==2.0.25
+alembic==1.13.1
+psycopg2-binary==2.9.9
+asyncpg==0.29.0
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.6
+
+# Data processing
+pandas==2.1.4
+numpy==1.26.3
+
+# API clients for data sources
+google-auth==2.26.2
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.114.0
+tweepy==4.14.0
+# linkedin-api (unofficial, would need custom implementation)
+
+# Background tasks
+celery==5.3.6
+redis==5.0.1
+
+# Graph database (optional)
+neo4j==5.16.0
+
+# Utilities
+python-dotenv==1.0.0
+httpx==0.26.0
+beautifulsoup4==4.12.3
+lxml==5.1.0
+
+# Testing
+pytest==7.4.4
+pytest-asyncio==0.23.3
+pytest-cov==4.1.0
